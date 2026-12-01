@@ -261,14 +261,14 @@ int main (void) {
 	cout << "max is " << *result.second << endl;
 	
 	// Trying out STL algorithm count...
-	unsigned keyID = 87654321;
-	int mycount = -1;
-	// *** You write it!
+	keyID = 87654321;
+	int mycount = count(upDB.begin(), upDB.end(), keyID);
+
 	cout << "Using std::count, IDNumber " << keyID << " appears " << mycount << " times in upDB.\n\n";
 
 	// Trying out STL algorithm for_each...
 	cout << "Using std::for_each to print full name of each person in upDB:\n";
-	// *** You write it!
+	for_each(upDB.begin(), upDB.end(), printFullName);
 
     return 0;
 }
