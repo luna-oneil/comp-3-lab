@@ -183,16 +183,14 @@ void displayUMLPeopleDB(const vector<UMLPerson>& upDB) {
 	cout << endl;
 }
 
-
 // *** Your team's modifications begin here...
 
-bool compare_IDs (const UMLPerson& lhs, const UMLPerson& rhs)
-{
-	// *** You write it!
+bool compare_IDs(const UMLPerson& lhs, const UMLPerson& rhs) {
+	return lhs.getIDNumber() < rhs.getIDNumber();
 }
 
-void printFullName (const UMLPerson& p) {
-	// *** You write it!
+void printFullName(const UMLPerson& p) {
+	cout << p.getFirstName() << " " << p.getLastName() << endl;
 }
 
 // Modify this driver program according to the directions given in the comments.
